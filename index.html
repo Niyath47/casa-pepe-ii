@@ -1,0 +1,327 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Casa Pepe II · Bar restaurante en Albal — Almuerzos, bocadillos y comida casera</title>
+  <meta name="description" content="Bar restaurante Casa Pepe II en Albal (Av. Padre Carlos Ferris, 59). Almuerzos valencianos, bocadillos de pan de horno, menú del día y comida casera desde las 6:00. Teléfono 961 26 69 66.">
+  <meta name="theme-color" content="#7A1C1C">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='10' fill='%237A1C1C'/%3E%3Ctext x='32' y='47' font-family='Georgia,serif' font-weight='900' font-size='42' text-anchor='middle' fill='%23E7A92E'%3EP%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Alfa+Slab+One&family=Caveat:wght@600;700&family=IBM+Plex+Mono:wght@500;600&family=Karla:ital,wght@0,400;0,600;0,800;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <a class="skip" href="#carta">Saltar al contenido</a>
+
+  <header class="topbar">
+    <div class="topbar__inner">
+      <p class="topbar__addr">Av. Padre Carlos Ferris, 59 · Albal</p>
+      <p class="status" id="status" role="status" aria-live="polite">
+        <span class="status__dot" aria-hidden="true"></span>
+        <span id="status-text">Consultando horario…</span>
+      </p>
+    </div>
+  </header>
+
+  <main>
+
+    <!-- HERO -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <p class="kicker">Bar restaurante · Albal (Valencia)</p>
+          <h1 class="hero__title" id="hero-title">
+            <span class="hero__casa">Casa</span>
+            <span class="hero__pepe">Pepe II</span>
+          </h1>
+          <p class="hero__lead">Abrimos a las 6:00 para el café y el almuerzo. Bocadillos con pan de horno, menú del día y comida casera. Terraza amplia y trato de barrio, como los de antes.</p>
+          <div class="hero__actions">
+            <a class="btn btn--mostaza" href="tel:+34961266966">
+              <svg viewBox="0 0 24 24" aria-hidden="true" width="19" height="19"><path fill="currentColor" d="M6.6 2h2.7c.5 0 .9.3 1 .8l1 4a1 1 0 0 1-.3 1L9.2 9.6a14 14 0 0 0 5.2 5.2l1.8-1.8a1 1 0 0 1 1-.3l4 1c.5.1.8.5.8 1v2.7a2 2 0 0 1-2.2 2A17 17 0 0 1 4.6 4.2 2 2 0 0 1 6.6 2Z"/></svg>
+              Llamar y reservar
+            </a>
+            <a class="btn btn--ghost" href="https://www.google.com/maps/dir/?api=1&amp;destination=Bar%20restaurante%20Casa%20Pepe%20II%2C%20Av.%20Padre%20Carlos%20Ferris%2C%2059%2C%2046470%20Albal%2C%20Valencia" target="_blank" rel="noopener">Cómo llegar</a>
+          </div>
+          <dl class="hero__facts">
+            <div><dt>Nota en Google</dt><dd>4,4 <span aria-hidden="true">★</span><span class="sr-only">de 5</span></dd></div>
+            <div><dt>Reseñas</dt><dd>345</dd></div>
+            <div><dt>Abrimos</dt><dd>6:00</dd></div>
+          </dl>
+        </div>
+
+        <figure class="arch hero__photo">
+          <p class="arch__stamp" aria-hidden="true"><span>Desde las</span><strong>6:00</strong><span>cada mañana</span></p>
+          <div class="arch__frame">
+            <img src="img/fachada.jpg" alt="Fachada del Bar Casa Pepe II en la Avenida Padre Carlos Ferris de Albal, con el cartel del local y la pizarra del menú del día en la puerta." width="1200" height="1600">
+          </div>
+          <figcaption class="arch__cap">
+            <span class="arch__tag">N.º 59</span>
+            <span class="arch__txt">Nuestra fachada en la Av. Padre Carlos Ferris, 59.</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- CARTA -->
+    <section class="carta" id="carta" aria-labelledby="carta-title">
+      <div class="wrap">
+        <header class="sec-head">
+          <p class="kicker">Qué se pide aquí</p>
+          <h2 class="sec-title" id="carta-title">Lo que se come en Casa Pepe II</h2>
+          <p class="sec-lead">Cocina de barrio, sin adornos. Esto es lo que más se pide y lo que más nos gusta poner.</p>
+        </header>
+
+        <div class="cards">
+          <article class="card reveal">
+            <div class="card__pic">
+              <img src="img/bocadillo.jpg" alt="Bocadillo grande de pan de horno con carne a la plancha, servido en un plato." width="1200" height="900" loading="lazy">
+              <span class="card__num" aria-hidden="true">01</span>
+            </div>
+            <div class="card__body">
+              <h3>Almuerzo valenciano</h3>
+              <p>Bocadillos generosos con pan de horno. La carne de caballo es la más comentada en las reseñas: si no la has probado, pregunta por ella.</p>
+              <ul class="chips" aria-label="Detalles">
+                <li>Pan de horno</li><li>Carne de caballo</li><li>Al momento</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__pic">
+              <img src="img/guiso.jpg" alt="Guiso casero servido en una cazuela de barro, junto a una cerveza y cacahuetes." width="1200" height="1600" loading="lazy">
+              <span class="card__num" aria-hidden="true">02</span>
+            </div>
+            <div class="card__body">
+              <h3>Menú del día</h3>
+              <p>Ensalada, primer plato, segundo plato, postre y bebida. Cocina casera de la de siempre, con platos de cuchara que cambian cada día.</p>
+              <ul class="chips" aria-label="Detalles">
+                <li>Ensalada</li><li>1.º y 2.º plato</li><li>Postre y bebida</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__pic">
+              <img src="img/cafes.jpg" alt="Bandeja con varios vasos de café solo y carajillos recién servidos." width="1200" height="900" loading="lazy">
+              <span class="card__num" aria-hidden="true">03</span>
+            </div>
+            <div class="card__body">
+              <h3>Café y desayunos</h3>
+              <p>Abrimos a las 6:00. Café, cortado o carajillo para empezar el día con fuerza antes del trabajo.</p>
+              <ul class="chips" aria-label="Detalles">
+                <li>Desde las 6:00</li><li>Café y carajillo</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__pic">
+              <img src="img/vinos.jpg" alt="Botella de vino tinto, una caña de cerveza y una tostada de jamón con aceite sobre la mesa." width="1200" height="2126" loading="lazy">
+              <span class="card__num" aria-hidden="true">04</span>
+            </div>
+            <div class="card__body">
+              <h3>Vinos, cañas y tapas</h3>
+              <p>Vino de la casa, cerveza bien fría y tapas para picar. Pide en la barra y te lo servimos al momento.</p>
+              <ul class="chips" aria-label="Detalles">
+                <li>Vino</li><li>Cañas</li><li>Tapas</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__pic">
+              <img src="img/terraza.jpg" alt="Esquina del bar Casa Pepe II con su cartel vertical de BAR y mesas y sillas en la terraza de la calle." width="1200" height="900" loading="lazy">
+              <span class="card__num" aria-hidden="true">05</span>
+            </div>
+            <div class="card__body">
+              <h3>Terraza amplia</h3>
+              <p>Terraza a pie de calle, ideal para grupos y para los días de sol. Dentro, el comedor tiene mesas grandes y espacio de sobra.</p>
+              <ul class="chips" aria-label="Detalles">
+                <li>Terraza</li><li>Para grupos</li><li>Accesible</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="card reveal">
+            <div class="card__pic">
+              <img src="img/interior.jpg" alt="Comedor interior del bar con arcos de ladrillo, mesas y sillas de madera." width="1200" height="900" loading="lazy">
+              <span class="card__num" aria-hidden="true">06</span>
+            </div>
+            <div class="card__body">
+              <h3>Ven en grupo</h3>
+              <p>Almuerzos de peña, comidas de trabajo o una mesa grande para la familia. Si venís varios, llama y te guardamos sitio.</p>
+              <ul class="chips" aria-label="Detalles">
+                <li>Reservas</li><li>Mesas grandes</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PIZARRA -->
+    <section class="pizarra" id="menu" aria-labelledby="pizarra-title">
+      <div class="wrap pizarra__grid">
+        <div class="pizarra__board reveal">
+          <p class="chalk chalk--title">Menú del día</p>
+          <ul class="chalk__list">
+            <li><span>Ensalada</span><em>fresca, de la casa</em></li>
+            <li><span>Primer plato</span><em>de cuchara</em></li>
+            <li><span>Segundo plato</span><em>a elegir</em></li>
+            <li><span>Postre</span><em>casero</em></li>
+            <li><span>Bebida</span><em>incluida</em></li>
+          </ul>
+          <p class="chalk chalk--foot">Pregunta qué hay hoy →</p>
+          <figure class="pizarra__photo" aria-hidden="true">
+            <img src="img/bocadillo-queso.jpg" alt="" width="1200" height="900" loading="lazy">
+            <figcaption>Bocadillo de la casa</figcaption>
+          </figure>
+        </div>
+
+        <div class="pizarra__copy">
+          <p class="kicker kicker--light">La pizarra del día</p>
+          <h2 class="sec-title" id="pizarra-title">Menú del día, como en casa</h2>
+          <p>Esto es lo que hay escrito en nuestra pizarra cada mañana. Los platos cambian según el mercado y la temporada, así que lo mejor es preguntar.</p>
+          <blockquote class="pizarra__quote">
+            <p>«Una maravilla, almuerzo muy económico y de calidad, servicio rápido.»</p>
+            <footer>— Vicente M., reseña en Google</footer>
+          </blockquote>
+          <div class="pizarra__actions">
+            <a class="btn btn--mostaza" href="tel:+34961266966">Preguntar el menú de hoy</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- VOCES -->
+    <section class="voces" id="opiniones" aria-labelledby="voces-title">
+      <div class="wrap voces__grid">
+        <div class="voces__intro">
+          <p class="kicker">Lo que dice la gente</p>
+          <h2 class="sec-title" id="voces-title">4,4 sobre 5 en Google</h2>
+          <p class="voces__stars" aria-hidden="true">★★★★<span>★</span></p>
+          <p class="voces__meta">345 reseñas de clientes en Google Maps</p>
+          <p class="voces__note">Lo más repetido: trato cercano, bocadillos grandes y buen precio.</p>
+        </div>
+
+        <div class="voces__list">
+          <blockquote class="quote reveal">
+            <p>«El trato excelente, los dueños encantadores, la comida casera y riquísima.»</p>
+            <footer>Cliente de Google</footer>
+          </blockquote>
+          <blockquote class="quote reveal">
+            <p>«Sin duda volveremos a repetir. Amables, atentos y rápidos. Con bocatas caseros de pan de horno, pocos quedan ya así.»</p>
+            <footer>Sandra Gómez · Google</footer>
+          </blockquote>
+          <blockquote class="quote reveal">
+            <p>«Un bar tradicional que destaca por su calidad y servicio, excelente relación calidad-precio. He almorzado diferente cada vez.»</p>
+            <footer>Juanjo García · Google</footer>
+          </blockquote>
+          <blockquote class="quote reveal">
+            <p>«Bar bien ubicado, con amplia terraza y aseos limpios. Bocatas muy buenos y un precio popular, ideal para ir en grupos.»</p>
+            <footer>Cliente de Google</footer>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- HORARIO -->
+    <section class="horas" id="horario" aria-labelledby="horas-title">
+      <div class="wrap horas__grid">
+        <div class="horas__intro">
+          <p class="kicker kicker--light">Horario de barra</p>
+          <h2 class="sec-title" id="horas-title">De 6:00 a 16:00, de lunes a viernes</h2>
+          <p class="horas__big" aria-hidden="true">6:00</p>
+          <p class="horas__lead">Abrimos con el café de primera hora y seguimos con almuerzos y comidas. El sábado cerramos a la 13:00 y el domingo descansamos.</p>
+          <p class="horas__now" id="board-now" aria-live="polite"></p>
+        </div>
+
+        <div class="horas__table" role="table" aria-label="Horario semanal">
+          <div class="horas__row horas__row--head" role="row">
+            <span role="columnheader">Día</span>
+            <span role="columnheader">Horario</span>
+          </div>
+          <div class="horas__row" role="row" data-day="1"><span role="cell">Lunes</span><span role="cell">06:00 – 16:00</span></div>
+          <div class="horas__row" role="row" data-day="2"><span role="cell">Martes</span><span role="cell">06:00 – 16:00</span></div>
+          <div class="horas__row" role="row" data-day="3"><span role="cell">Miércoles</span><span role="cell">06:00 – 16:00</span></div>
+          <div class="horas__row" role="row" data-day="4"><span role="cell">Jueves</span><span role="cell">06:00 – 16:00</span></div>
+          <div class="horas__row" role="row" data-day="5"><span role="cell">Viernes</span><span role="cell">06:00 – 16:00</span></div>
+          <div class="horas__row" role="row" data-day="6"><span role="cell">Sábado</span><span role="cell">06:00 – 13:00</span></div>
+          <div class="horas__row horas__row--off" role="row" data-day="0"><span role="cell">Domingo</span><span role="cell">Cerrado</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACTO -->
+    <section class="contacto" id="contacto" aria-labelledby="cont-title">
+      <div class="wrap contacto__grid">
+        <div class="contacto__form-wrap">
+          <p class="kicker kicker--light">Reservas y encargos</p>
+          <h2 class="sec-title" id="cont-title">¿Mesa, comida para llevar o menú de hoy?</h2>
+          <p class="contacto__lead">Cuéntanos qué necesitas y te contestamos por WhatsApp. Para reservas, también puedes llamarnos directamente: es lo más rápido.</p>
+
+          <form class="form" id="enquiry" novalidate>
+            <div class="field">
+              <label for="f-name">Tu nombre</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" placeholder="María" required>
+            </div>
+            <div class="field">
+              <label for="f-topic">Sobre qué</label>
+              <select id="f-topic" name="topic">
+                <option value="reservar una mesa">Reservar una mesa</option>
+                <option value="comida para llevar">Comida para llevar</option>
+                <option value="un almuerzo para grupo">Un almuerzo para grupo</option>
+                <option value="el menú de hoy">El menú de hoy</option>
+                <option value="otra cosa">Otra cosa</option>
+              </select>
+            </div>
+            <div class="field field--full">
+              <label for="f-msg">Tu mensaje</label>
+              <textarea id="f-msg" name="msg" rows="4" placeholder="Hola, querría reservar para 4 personas mañana a las 10:00." required></textarea>
+            </div>
+            <p class="form__error" id="form-error" role="alert" hidden></p>
+            <div class="form__actions">
+              <button class="btn btn--mostaza" type="submit">Abrir WhatsApp con el mensaje</button>
+              <a class="btn btn--line" href="tel:+34961266966">O llama: 961 26 69 66</a>
+            </div>
+            <p class="form__fine">Se abrirá WhatsApp con el texto ya escrito. Tú decides si lo envías.</p>
+          </form>
+        </div>
+
+        <div class="contacto__side">
+          <aside class="comanda" aria-label="Datos de contacto">
+            <p class="comanda__head">Casa Pepe II <span>* COMANDA *</span></p>
+            <p class="comanda__row"><span>Dirección</span><strong>Av. Padre Carlos Ferris, 59<br>46470 Albal (Valencia)</strong></p>
+            <p class="comanda__row"><span>Teléfono</span><a href="tel:+34961266966">961 26 69 66</a></p>
+            <p class="comanda__row"><span>Horario</span><strong>L–V 6:00–16:00 · Sáb 6:00–13:00<br>Domingo cerrado</strong></p>
+            <p class="comanda__row"><span>Plus code</span><strong>9HWV+PJ Albal</strong></p>
+            <a class="comanda__cta" href="https://www.google.com/maps/search/?api=1&amp;query=Bar%20restaurante%20Casa%20Pepe%20II%2C%20Albal" target="_blank" rel="noopener">Abrir en Google Maps →</a>
+            <p class="comanda__bars" aria-hidden="true"></p>
+          </aside>
+
+          <div class="contacto__map">
+            <iframe title="Mapa de Bar restaurante Casa Pepe II en Albal" src="https://www.google.com/maps?q=Av.%20Padre%20Carlos%20Ferris%2C%2059%2C%2046470%20Albal%2C%20Valencia&amp;z=17&amp;output=embed" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="foot">
+    <div class="wrap foot__inner">
+      <p class="foot__brand">Casa Pepe II <span>Bar restaurante · Albal</span></p>
+      <p class="foot__line">Av. Padre Carlos Ferris, 59 · 46470 Albal · <a href="tel:+34961266966">961 26 69 66</a></p>
+      <p class="foot__line foot__line--small">Fotos de clientes publicadas en la ficha de Google Maps. Datos: Google Maps y directorios locales (diciembre de 2026). El menú y los precios pueden cambiar; confirma por teléfono.</p>
+    </div>
+  </footer>
+
+  <a class="fab" href="https://wa.me/34961266966?text=Hola%2C%20escribo%20a%20Casa%20Pepe%20II." target="_blank" rel="noopener" aria-label="Escribir a Casa Pepe II por WhatsApp">
+    <svg viewBox="0 0 24 24" aria-hidden="true" width="26" height="26"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20Zm4.4-5.9c-.2-.1-1.4-.7-1.6-.8-.2-.1-.4-.1-.5.1l-.7.9c-.1.2-.3.2-.5.1a6.6 6.6 0 0 1-3.3-2.9c-.1-.2 0-.4.1-.5l.4-.5c.1-.2.2-.3.3-.5v-.4l-.8-1.8c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3 2.9 2.9 0 0 0-.9 2.1 5 5 0 0 0 1 2.7 10 10 0 0 0 4 3.6c1.4.5 2 .6 2.7.5a2.4 2.4 0 0 0 1.6-1.1 2 2 0 0 0 .1-1.1c0-.1-.2-.2-.3-.3Z"/></svg>
+  </a>
+
+  <script type="module" src="./main.js"></script>
+</body>
+</html>
